@@ -1,0 +1,13 @@
+{
+	"nodes":[
+		{"id":"3883cb886f5f5d5b","x":-47,"y":246,"width":400,"height":400,"type":"file","file":"Todo.md"},
+		{"id":"c51775b0b66e1b91","x":-181,"y":-45,"width":250,"height":60,"type":"text","text":"Example one"},
+		{"id":"fbbf9b27b1e73bc2","x":251,"y":-38,"width":250,"height":60,"type":"text","text":"Example 2"},
+		{"id":"afc9a2154bc1b03b","x":226,"y":121,"width":250,"height":60,"type":"text","text":""}
+	],
+	"edges":[
+		{"id":"fd9ed1d07467de1f","fromNode":"c51775b0b66e1b91","fromSide":"right","toNode":"fbbf9b27b1e73bc2","toSide":"left"},
+		{"id":"ac784de59c6c2b0c","fromNode":"fbbf9b27b1e73bc2","fromSide":"bottom","toNode":"afc9a2154bc1b03b","toSide":"top"},
+		{"id":"451e498a0026fb2b","fromNode":"afc9a2154bc1b03b","fromSide":"bottom","toNode":"3883cb886f5f5d5b","toSide":"top"}
+	]
+}

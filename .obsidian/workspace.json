@@ -35,9 +35,14 @@
             "id": "68b35d60fe3c88e5",
             "type": "leaf",
             "state": {
-              "type": "excalidraw",
+              "type": "canvas",
               "state": {
-                "file": "Excalidraw/Drawing 2023-12-14 23.27.43.excalidraw.md"
+                "file": "Canvas.canvas",
+                "viewState": {
+                  "x": 0,
+                  "y": 345.03,
+                  "zoom": 0
+                }
               }
             }
           }
@@ -108,7 +113,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Excalidraw/Drawing 2023-12-14 23.27.43.excalidraw.md",
+                "file": "Canvas.canvas",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -125,7 +130,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Excalidraw/Drawing 2023-12-14 23.27.43.excalidraw.md",
+                "file": "Canvas.canvas",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -148,7 +153,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Excalidraw/Drawing 2023-12-14 23.27.43.excalidraw.md"
+                "file": "Canvas.canvas"
               }
             }
           }
@@ -170,11 +175,12 @@
       "obsidian-excalidraw-plugin:Create new drawing": false
     }
   },
-  "active": "68b35d60fe3c88e5",
+  "active": "96a4f9fbe3aba7f2",
   "lastOpenFiles": [
+    "Canvas.canvas",
+    "Excalidraw/Drawing 2023-12-14 23.27.43.excalidraw.md",
     "Home.md",
     "Todo.md",
-    "Excalidraw/Drawing 2023-12-14 23.27.43.excalidraw.md",
     "Excalidraw",
     "Todos.md"
   ]
