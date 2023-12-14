@@ -7,11 +7,11 @@ kanban-plugin: basic
 ## Thinking
 
 - [ ] Make Obsidian Git Wiki Thing
-- [ ] Get a job
 
 
 ## Doing
 
+- [ ] Get a job
 - [ ] Reference credit
 
 
